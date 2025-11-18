@@ -1,0 +1,27 @@
+{
+  "name": "fs-utils",
+  "version": "1.0.0",
+  "description": "Various file system utilities",
+  "main": "dist/fs-utils.js",
+  "types": "dist/fs-utils.d.ts",
+  "scripts": {
+    "start": "node app.js",
+    "build": "tsc",
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "pino": "^10.1.0",
+    "toml": "^3.0.0",
+    "yaml": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.10"
+  }
+}
